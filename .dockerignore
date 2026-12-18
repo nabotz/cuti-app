@@ -1,0 +1,9 @@
+.git
+.github
+.railway
+.env*
+docs
+storage
+tests
+*.sqlite*
+*.log

@@ -1,0 +1,7 @@
+/.railway/
+/.env
+/.env.*
+*.log
+*.sqlite
+*.sqlite-*
+/docs/screenshots*/

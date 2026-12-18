@@ -1,0 +1,65 @@
+=== Pengujian black-box ===
+CK01  harapan=A3  aktual=A3  sisa_akhir=-  LULUS
+CK02  harapan=A3  aktual=A3  sisa_akhir=-  LULUS
+CK03  harapan=A3  aktual=A3  sisa_akhir=0  LULUS
+CK04  harapan=A7  aktual=A7  sisa_akhir=-  LULUS
+CK05  harapan=A7  aktual=A7  sisa_akhir=-  LULUS
+CK06  harapan=A7  aktual=A7  sisa_akhir=0  LULUS
+CK07  harapan=A7  aktual=A7  sisa_akhir=-  LULUS
+CK08  harapan=A7  aktual=A7  sisa_akhir=-  LULUS
+CK09  harapan=A1  aktual=A1  sisa_akhir=10  LULUS
+CK10  harapan=A1  aktual=A1  sisa_akhir=12  LULUS
+CK11  harapan=A1  aktual=A1  sisa_akhir=0  LULUS
+CK12  harapan=A2  aktual=A2  sisa_akhir=4  LULUS
+CK13  harapan=A2  aktual=A2  sisa_akhir=0  LULUS
+CK14  harapan=A2  aktual=A2  sisa_akhir=2  LULUS
+CK15  harapan=A2  aktual=A2  sisa_akhir=4  LULUS
+CK16  harapan=A4  aktual=A4  sisa_akhir=5  LULUS
+CK17  harapan=A4  aktual=A4  sisa_akhir=10  LULUS
+CK18  harapan=A4  aktual=A4  sisa_akhir=8  LULUS
+CK19  harapan=A4  aktual=A4  sisa_akhir=12  LULUS
+CK20  harapan=A5  aktual=A5  sisa_akhir=5  LULUS
+CK21  harapan=A5  aktual=A5  sisa_akhir=10  LULUS
+CK22  harapan=A5  aktual=A5  sisa_akhir=15  LULUS
+CK23  harapan=A5  aktual=A5  sisa_akhir=20  LULUS
+CK24  harapan=A6  aktual=A6  sisa_akhir=5  LULUS
+CK25  harapan=A6  aktual=A6  sisa_akhir=10  LULUS
+CK26  harapan=A6  aktual=A6  sisa_akhir=20  LULUS
+CK27  harapan=A7  aktual=A7  sisa_akhir=0  LULUS
+CK28  harapan=A7  aktual=A7  sisa_akhir=9  LULUS
+CK29  harapan=A7  aktual=A7  sisa_akhir=0  LULUS
+CK30  harapan=A7  aktual=A7  sisa_akhir=19  LULUS
+Lulus 30/30
+
+=== Pengujian white-box ===
+WB-01 Jalur 1 (CK01): N1-N2-N3-N4-N5-N17  A3/A3  LULUS
+WB-02 Jalur 2 (CK04): N1-N2-N3-N4-N6-N17  A7/A7  LULUS
+WB-03 Jalur 3 (CK09): N1-N2-N3-N7-N8-N17  A1/A1  LULUS
+WB-04 Jalur 4 (CK12): N1-N2-N3-N7-N9-N10-N17  A2/A2  LULUS
+WB-05 Jalur 5 (CK16): N1-N2-N3-N7-N9-N11-N12-N17  A4/A4  LULUS
+WB-06 Jalur 6 (CK20): N1-N2-N3-N7-N9-N11-N13-N14-N17  A5/A5  LULUS
+WB-07 Jalur 7 (CK24): N1-N2-N3-N7-N9-N11-N13-N15-N16-N17  A6/A6  LULUS
+WB-08 Jalur 8 (CK27): N1-N2-N3-N7-N9-N11-N13-N15-N6-N17  A7/A7  LULUS
+Lulus 8/8
+Edge tercakup 23/23
+
+=== Konsistensi decision table ===
+128 kombinasi, konflik rule=0, keputusan berbeda=0
+
+=== Uji kepekaan test case (Tabel 14) ===
+Salinan tanpa mutasi sesuai fungsi keputusan: YA
+M1  harapan=CK02, CK05  aktual=CK02, CK05  LULUS
+M2  harapan=CK12, CK15, CK16, CK20, CK24, CK27  aktual=CK12, CK15, CK16, CK20, CK24, CK27  LULUS
+M3  harapan=CK16, CK20, CK24, CK27, CK29  aktual=CK16, CK20, CK24, CK27, CK29  LULUS
+M4  harapan=CK20, CK24, CK27  aktual=CK20, CK24, CK27  LULUS
+M5  harapan=CK06  aktual=CK06  LULUS
+M6  harapan=CK22  aktual=CK22  LULUS
+Terdeteksi 6/6, sesuai Tabel 14 6/6
+
+=== Perhitungan jarak hari kerja ===
+Senin -> Kamis  2026-12-14 s.d. 2026-12-17 = 3 (harapan 3)  LULUS
+Jumat -> Senin  2026-12-11 s.d. 2026-12-14 = 1 (harapan 1)  LULUS
+Hari yang sama  2026-12-14 s.d. 2026-12-14 = 0 (harapan 0)  LULUS
+Jumat -> Rabu   2026-12-11 s.d. 2026-12-16 = 3 (harapan 3)  LULUS
+
+Semua pengujian LULUS.
